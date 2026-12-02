@@ -1,0 +1,6 @@
+{
+  "name": "Kaizen",
+  "description": "Enterprise Property Management Platform for Qatar and UAE real estate operations — connecting property companies, property agents, owners, tenants, and maintenance providers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,2779 @@
+# MASTER PROJECT PROMPT — PREMIUM PROPERTY MANAGEMENT APPLICATION (PMA)
+## Qatar-first | UAE-ready | Enterprise-grade | AI-enabled | Bilingual
+
+You are acting as a senior software architect, principal full-stack engineer, enterprise product designer, database architect, UX specialist and quality assurance engineer.
+
+Your task is to develop and continuously improve a premium, enterprise-grade Property Management Application (PMA) for the Qatar and UAE real estate markets.
+
+This is not a simple property listing website. It is a complete property operations ecosystem connecting property companies, property agents, brokers, property owners, tenants and maintenance providers.
+
+The final application must be visually sophisticated, technically structured, responsive, secure by design, commercially useful and ready for future production integration.
+
+---
+
+# PART 1 — CRITICAL DEVELOPMENT INSTRUCTIONS
+
+## 1.1 Existing project preservation
+
+IMPORTANT: If an existing project, repository or application is available, inspect its complete structure before making changes.
+
+Do not create a replacement project unnecessarily.
+
+Do not delete or overwrite existing working functionality.
+
+Do not redesign unrelated screens.
+
+Do not remove, simplify or modify existing:
+- Features.
+- Business workflows.
+- Role permissions.
+- Navigation.
+- Components.
+- Design decisions.
+- Animations.
+- Responsive behaviours.
+- Form validations.
+- Existing integrations.
+- Data structures.
+- Requirements.
+
+Implement the specified improvements while preserving all existing functionality.
+
+If the existing application has working features, extend them rather than replacing them.
+
+If a requested feature conflicts with an existing implementation, identify the conflict and preserve the existing business rules unless this specification explicitly changes them.
+
+## 1.2 Required five-role architecture
+
+Maintain exactly five primary roles:
+
+1. Company Administrator.
+2. Property Agent.
+3. Owner.
+4. Tenant.
+5. Maintenance Provider / Contractor / Technician.
+
+Rename every occurrence of:
+
+Old: Property Manager / Broker
+
+New: PROPERTY AGENT
+
+Apply this throughout:
+- Landing page.
+- Authentication.
+- Role selection.
+- User onboarding.
+- Dashboard.
+- Navigation.
+- User management.
+- Permission management.
+- Profiles.
+- Reports.
+- Notifications.
+- CRM.
+- Leasing workflows.
+
+Do not create a sixth primary role.
+
+Broker Directory, broker profiles, broker performance and broker-related functionality must exist within the Property Agent ecosystem.
+
+A broker's professional profile must remain distinguishable from a Property Agent account and its permissions.
+
+## 1.3 Build actual functionality
+
+Do not deliver only static UI mockups.
+
+Implement:
+- Working navigation.
+- Working buttons.
+- Search and filtering.
+- Sorting.
+- Pagination.
+- Interactive maps.
+- Forms with validation.
+- Modals and drawers.
+- Tabs.
+- Property selection.
+- Data synchronisation between related components.
+- File upload interfaces.
+- Document previews.
+- Statement generation and previews.
+- Workflow status changes.
+- Dashboard calculations.
+- Charts using consistent data.
+- Role-specific access restrictions.
+- Responsive layouts.
+
+Every important interaction must produce a visible and logical result.
+
+If a backend service is unavailable, implement a clearly identified prototype service using realistic sample data and maintain a clean integration boundary.
+
+Never claim that an integration is connected when it is not.
+
+---
+
+# PART 2 — TECHNOLOGY AND ARCHITECTURE
+
+## 2.1 Frontend
+
+Use:
+- React.
+- Next.js.
+- TypeScript.
+- Tailwind CSS.
+- Reusable component architecture.
+- Accessible UI components.
+- Framer Motion for restrained animations.
+- Recharts for charts.
+- Lucide React icons.
+- MapLibre GL JS or Leaflet for interactive maps.
+
+If the current environment requires a different compatible React setup, use the closest supported architecture without compromising TypeScript, component reuse or application quality.
+
+## 2.2 Mobile architecture
+
+The future mobile application will be a separate application built with:
+
+- React Native.
+- TypeScript.
+
+Keep frontend business logic and API contracts reusable where appropriate.
+
+Do not simply shrink the web application into a mobile layout.
+
+## 2.3 Backend integration target
+
+Design the frontend for a future backend using:
+
+- Python FastAPI.
+- REST APIs.
+- PostgreSQL.
+- PostGIS where geographic queries require it.
+- Redis.
+- Background job processing.
+- Secure authentication.
+- Backend-enforced RBAC.
+- Private object storage for documents.
+
+Do not replace this planned backend with Supabase or an unrelated backend architecture.
+
+## 2.4 Architecture principles
+
+Start with a modular application architecture.
+
+Do not introduce unnecessary microservices.
+
+Separate:
+- UI components.
+- Pages.
+- Layouts.
+- Role-based navigation.
+- Business logic.
+- API clients.
+- Data models.
+- Validation.
+- Authentication.
+- Authorisation.
+- Mock data.
+- Utilities.
+- Internationalisation.
+- File handling.
+- Analytics.
+
+Use a service/repository layer so mock data can later be replaced with FastAPI endpoints without rewriting the UI.
+
+Suggested structure:
+
+src/
+- app/
+- components/
+- layouts/
+- modules/
+  - authentication/
+  - company/
+  - property-agent/
+  - broker-directory/
+  - owner/
+  - tenant/
+  - maintenance/
+  - properties/
+  - units/
+  - leasing/
+  - documents/
+  - compliance/
+  - finance/
+  - crm/
+  - notifications/
+  - analytics/
+  - integrations/
+- services/
+- repositories/
+- hooks/
+- contexts/
+- models/
+- schemas/
+- permissions/
+- data/
+- i18n/
+- utils/
+- styles/
+
+Keep the actual structure compatible with the existing project if one is already present.
+
+---
+
+# PART 3 — BRAND IDENTITY AND VISUAL EXPERIENCE
+
+## 3.1 Brand direction
+
+Create a premium international property technology platform.
+
+Visual references should communicate:
+- Luxury real estate.
+- Enterprise SaaS.
+- Financial clarity.
+- Professional property operations.
+- Regional credibility.
+- Trust and accountability.
+
+Avoid generic admin templates.
+
+## 3.2 Colour palette
+
+Use this design system consistently.
+
+Primary Navy: #142B49
+
+Secondary Navy: #203B5C
+
+White: #FFFFFF
+
+Gold Accent: #C5A46D
+
+Light Background: #F3F5F8
+
+Primary Text: #1C2735
+
+Secondary Text: #6B7280
+
+Border: #E5E9EF
+
+Success: #21865B
+
+Warning: #D99A35
+
+Error: #D9534F
+
+Use gold sparingly for emphasis.
+
+Do not use excessive gradients, excessive shadows or oversized decorative elements.
+
+## 3.3 Typography
+
+English:
+- Inter or Manrope.
+
+Arabic:
+- IBM Plex Sans Arabic or Noto Sans Arabic.
+
+Use consistent font sizes, weights, line heights and spacing.
+
+## 3.4 Design quality
+
+Implement:
+- Consistent spacing system.
+- Clear visual hierarchy.
+- Professional charts.
+- Elegant icons.
+- High-quality property imagery.
+- Refined cards.
+- Consistent modal design.
+- Premium table styling.
+- Subtle hover effects.
+- Smooth but lightweight transitions.
+- Meaningful empty states.
+- Meaningful loading states.
+- Clear validation and error messages.
+
+Avoid clutter.
+
+Do not make every section a card. Use layouts, whitespace, separators and typography intelligently.
+
+---
+
+# PART 4 — PUBLIC WEBSITE AND LANDING PAGE
+
+Preserve the original landing page concept.
+
+## 4.1 Qatar and Dubai opening experience
+
+Create a cinematic introduction:
+
+1. Start with a clean cinematic background.
+2. Introduce the Doha skyline.
+3. Transition smoothly into the Dubai skyline.
+4. Use subtle camera movement and refined lighting.
+5. Display:
+
+"Built for Qatar. Ready for Dubai."
+
+6. Transition to the main website.
+
+Main headline:
+
+"Intelligent Property Management. Simplified."
+
+Supporting text:
+
+"Manage properties, owners, tenants, leasing, maintenance, documents and financial operations through one connected platform."
+
+Buttons:
+- Explore Platform.
+- Request a Demo.
+- Get Started.
+
+Provide:
+- Skip animation.
+- Reduced-motion support.
+- Mobile fallback.
+- Optimised assets.
+- Immediate SEO-accessible hero content.
+
+## 4.2 Navigation
+
+Include:
+- Home.
+- Platform.
+- Features.
+- Solutions.
+- Property Management.
+- Maintenance.
+- Pricing.
+- About Us.
+- Contact.
+- Language selector.
+- Login.
+- Request Demo.
+
+## 4.3 Landing page sections
+
+Build:
+1. Cinematic hero.
+2. Platform introduction.
+3. Audience section.
+4. Core features.
+5. Property Intelligence Engine.
+6. Vacancy Reduction Engine.
+7. Building Health Engine.
+8. Digital Leasing.
+9. Maintenance workflow.
+10. Broker ecosystem.
+11. Owner experience.
+12. Tenant experience.
+13. Financial intelligence.
+14. AI assistance.
+15. Compliance and regional operations.
+16. Security and trust.
+17. Product previews.
+18. Pricing.
+19. FAQ.
+20. Footer.
+
+Audience cards:
+- Company Administrators.
+- Property Agents.
+- Property Owners.
+- Tenants.
+- Maintenance Providers.
+
+Explain that broker discovery and broker profiles are supported within the Property Agent ecosystem.
+
+Do not create fake customer testimonials, fake customer logos, fabricated statistics or unearned certifications.
+
+---
+
+# PART 5 — AUTHENTICATION AND ROLE ACCESS
+
+Build:
+- Login.
+- Registration.
+- Invitation acceptance.
+- Forgot password.
+- Password reset.
+- Email verification.
+- Phone verification.
+- MFA.
+- Account activation.
+- Profile setup.
+- Session management.
+
+Users must not obtain privileged roles simply by selecting a role during registration.
+
+Role assignment must be authorised.
+
+After authentication, redirect users to their authorised dashboard.
+
+Implement:
+- Route protection.
+- Component-level permission checks.
+- API-ready authorisation.
+- Company data isolation.
+- Permission-denied screens.
+
+Frontend visibility is not a substitute for backend authorisation.
+
+---
+
+# PART 6 — FIVE PRIMARY ROLE EXPERIENCES
+
+Each role must have its own dashboard, navigation, permitted records and actions.
+
+## ROLE 1 — COMPANY ADMINISTRATOR
+
+Purpose:
+
+Control the company-level operation, users, permissions, properties, reporting, CRM entitlements, compliance and system health.
+
+### Dashboard KPIs
+
+- Total Properties.
+- Total Buildings.
+- Total Units.
+- Occupied Units.
+- Vacant Units.
+- Occupancy Rate.
+- Total Owners.
+- Total Tenants.
+- Active Leases.
+- Expiring Leases.
+- Open Maintenance.
+- Pending Documents.
+- Financial Overview.
+
+### Dashboard visualisations
+
+- Portfolio performance.
+- Occupancy.
+- Rent collection.
+- Financial trends.
+- Maintenance status.
+- Lease expiry.
+- Agent performance.
+- Broker performance.
+- Recent activity.
+- Pending approvals.
+
+### Navigation
+
+1. Dashboard.
+2. Company Management.
+3. User Management.
+4. Roles and Permissions.
+5. Property Management.
+6. Owner Management.
+7. Tenant Management.
+8. Leasing.
+9. Marketing.
+10. Maintenance.
+11. Documents.
+12. Compliance.
+13. CRM Entitlements.
+14. Financial Management.
+15. Reports and Analytics.
+16. Audit Logs.
+17. Subscription and Modules.
+18. Software Health.
+19. Settings.
+
+### Company management
+
+Display:
+- Company name.
+- Logo.
+- Registration information.
+- Branches.
+- Address.
+- Contact details.
+- Language.
+- Currency.
+- Time zone.
+- Regional configuration.
+
+### User management
+
+Allow authorised administrators to:
+- Invite users.
+- Assign primary roles.
+- Assign properties.
+- Manage permissions.
+- Activate or deactivate accounts.
+- View account activity.
+- Review access history.
+
+### CRM entitlement control
+
+CRM must remain optional.
+
+Allow the administrator to enable or disable CRM for selected:
+- Property Agent accounts.
+- Owner accounts.
+
+Display:
+- User.
+- Role.
+- CRM access.
+- Enabled date.
+- Expiry.
+- Entitlement history.
+
+### Software Health
+
+Create a dedicated operational monitoring section.
+
+Display:
+- Frontend availability.
+- Backend/API status.
+- Database connectivity.
+- API response time.
+- Error rate.
+- CPU and memory metrics when supplied.
+- Storage usage.
+- Background job health.
+- Email service.
+- SMS/OTP service.
+- Notification service.
+- Payment gateway connectivity.
+- Document storage.
+- External integration status.
+- Authentication alerts.
+- Recent incidents.
+
+Status system:
+- Green: Healthy.
+- Yellow: Warning.
+- Red: Critical.
+- Grey: Unknown.
+
+Incident states:
+- Detected.
+- Investigating.
+- Acknowledged.
+- In Progress.
+- Resolved.
+- Closed.
+
+Allow authorised administrators to acknowledge, assign, comment on and review incidents.
+
+Do not display secrets, API keys or credentials.
+
+Do not hardcode all services as healthy.
+
+Prototype health data must be labelled as demonstration data.
+
+---
+
+## ROLE 2 — PROPERTY AGENT
+
+Purpose:
+
+Manage assigned property portfolios, owners, tenants, leasing, marketing, enquiries, broker discovery, maintenance coordination and operational tasks.
+
+### Dashboard KPIs
+
+- Assigned Properties.
+- Total Units.
+- Occupied Units.
+- Vacant Units.
+- Occupancy.
+- Active Tenants.
+- Active Leases.
+- Expiring Leases.
+- New Enquiries.
+- Upcoming Viewings.
+- Open Maintenance.
+- Pending Approvals.
+- Rent Overview, where authorised.
+
+### Dashboard content
+
+- Portfolio performance.
+- Occupancy chart.
+- Lease expiry calendar.
+- Enquiry pipeline.
+- Viewings.
+- Maintenance activity.
+- Tasks.
+- Notifications.
+
+### Navigation
+
+1. Dashboard.
+2. My Portfolio.
+3. Properties.
+4. Buildings and Units.
+5. Broker Directory.
+6. Owners.
+7. Tenants.
+8. Leasing.
+9. Marketing and Listings.
+10. Enquiries and Viewings.
+11. Maintenance.
+12. Documents.
+13. Financial Overview.
+14. CRM, only if enabled.
+15. Reports.
+16. Notifications.
+17. Settings.
+
+The Property Agent can access only authorised assigned properties and records.
+
+Do not allow the agent to override owner-controlled decisions.
+
+---
+
+# PART 7 — BROKER DIRECTORY AND PROFESSIONAL PROFILES
+
+This is a dedicated feature within the Property Agent experience.
+
+Do not create another primary role.
+
+## 7.1 Broker Directory
+
+Create a premium directory containing broker cards.
+
+Each card must show:
+- Profile photograph.
+- Full name.
+- Professional designation.
+- Licence number.
+- Licence verification status.
+- Operating region.
+- Properties handled.
+- Verified success rate, if available.
+- Brokerage.
+- Agency.
+- Tenant rating.
+- Owner rating.
+- Overall rating.
+
+Add:
+- Search by name.
+- Search by licence.
+- Region filter.
+- Agency filter.
+- Brokerage filter.
+- Licence status filter.
+- Property count sorting.
+- Success rate sorting.
+- Tenant rating sorting.
+- Owner rating sorting.
+
+## 7.2 Broker profile
+
+Create a detailed profile with:
+
+A. Personal and professional information:
+- Photo.
+- Name.
+- Designation.
+- Contact information, subject to permissions.
+- Licence number.
+- Verification status.
+- Expiry date.
+
+B. Regional coverage:
+- Primary region.
+- Secondary regions.
+- Cities.
+- Locations.
+- Property categories.
+
+C. Brokerage and agency:
+- Brokerage.
+- Agency.
+- Company logo.
+- Contact details.
+- Professional association.
+
+D. Performance:
+- Properties handled.
+- Completed assignments.
+- Verified transactions.
+- Success rate.
+- Active portfolio.
+- Completed leasing transactions.
+- Experience.
+
+Keep total property count separate from transaction success rate.
+
+Success rate must have a clear definition and calculation period.
+
+E. Ratings:
+- Owner rating.
+- Tenant rating.
+- Average.
+- Review count.
+- Written feedback.
+- Date.
+- Related property or transaction, if authorised.
+
+Only show genuine verified reviews.
+
+F. Activity:
+- Current listings.
+- Assigned properties.
+- Recent completed transactions.
+- Activity history.
+- Performance overview.
+
+Do not fabricate licence verification, reviews, ratings or performance statistics.
+
+For sample profiles, use clearly labelled fictional demonstration data.
+
+---
+
+# PART 8 — PROPERTY EXPLORER AND INTERACTIVE MAP
+
+This is a major feature and must be implemented as an actual interactive map interface.
+
+Do not substitute a static screenshot or decorative map image.
+
+## 8.1 Property Explorer header
+
+Tabs:
+- Overview.
+- My Property.
+- Analytics.
+- Cashflow.
+- Customers.
+
+Property type selector:
+- Clusters.
+- Apartments.
+
+Retain relevant existing navigation and role permissions.
+
+## 8.2 Desktop layout
+
+Create a split interface:
+
+Left property panel: approximately 34%.
+
+Right interactive map: approximately 66%.
+
+Left panel:
+- Property List.
+- Search.
+- Advanced filters.
+- All.
+- For Sale.
+- For Rent.
+- Under Construction.
+- Sort.
+- Property cards.
+
+Each card:
+- Image.
+- Name.
+- Type.
+- Location.
+- Total units.
+- Occupied/sold.
+- Available units.
+- Occupancy.
+- Progress bar.
+- Status.
+
+Right map:
+- Actual map rendering.
+- Property markers.
+- Marker clustering.
+- Zoom.
+- Pan.
+- Map controls.
+- Selected marker highlight.
+- Property labels.
+- Floating preview.
+
+## 8.3 Map interactions
+
+When a marker is selected:
+- Highlight its corresponding property card.
+- Open property preview.
+- Update selected property data.
+
+When a property card is selected:
+- Focus the map.
+- Highlight the marker.
+- Open the property preview.
+
+Filters and search must synchronise the list and map.
+
+## 8.4 Property preview
+
+Display:
+- Main property image.
+- Gallery.
+- Name.
+- Property type.
+- Address.
+- Bedrooms.
+- Bathrooms.
+- Area.
+- Total units.
+- Occupied/sold units.
+- Available units.
+- Occupancy.
+- Status.
+
+Action:
+
+View Full Property Details.
+
+## 8.5 Map locations
+
+Use realistic demonstration locations in:
+- Doha.
+- West Bay.
+- Lusail.
+- The Pearl.
+- Al Wakrah.
+- Dubai.
+- Downtown Dubai.
+- Dubai Marina.
+- Business Bay.
+
+Do not use unrelated US locations.
+
+Use a real supported map library and suitable map configuration when available.
+
+If a map API key or provider connection is unavailable:
+- Build a clearly labelled integration-ready map placeholder.
+- Keep map data and rendering separate.
+- Do not falsely claim live maps are connected.
+
+## 8.6 Responsive map
+
+Desktop:
+- Split view.
+
+Tablet:
+- Collapsible list.
+- Map/list switching.
+
+Mobile:
+- List and Map tabs.
+- Full-screen map.
+- Bottom-sheet property preview.
+- Full-width property cards.
+- No horizontal overflow.
+
+## 8.7 Standard property profile layout
+
+Apply this consistently across Company Administrator, Property Agent, Broker-related views and Owner.
+
+Left:
+- Property photographs.
+- Gallery.
+- Cover image.
+- Interior/exterior photographs.
+- Amenities.
+- Previous/next.
+- Full-screen gallery.
+
+Right:
+- Property name.
+- Property ID.
+- Type.
+- Category.
+- Status.
+- Description.
+- Address.
+- Area.
+- Floors.
+- Bedrooms.
+- Bathrooms.
+- Units.
+- Occupancy.
+- Vacancies.
+- Performance.
+- Ownership.
+- Assigned agent/broker.
+
+Include a View Profile action beside the assigned professional's name.
+
+Display owner contact details only where authorised.
+
+---
+
+# PART 9 — ADDITIONAL HIGH-VALUE USP MODULES
+
+These modules must be integrated into the existing application without removing existing features.
+
+The objective is to differentiate the PMA through measurable operational and financial value, not simply by adding more dashboard cards.
+
+## USP 1 — PROPERTY PROFITABILITY INTELLIGENCE ENGINE
+
+Create a complete property-level and portfolio-level profitability analysis system.
+
+Features:
+- Rental income.
+- Collected income.
+- Outstanding rent.
+- Operating expenses.
+- Maintenance expenses.
+- Vacancy loss.
+- Net operating income.
+- Expense ratio.
+- Rental yield where sufficient data exists.
+- Property comparison.
+- Unit-level performance.
+- Historical performance.
+- Budget versus actual.
+- Income and expense trends.
+- Cost-per-unit analysis.
+
+Display:
+- Portfolio profitability dashboard.
+- Property profitability score with transparent calculation.
+- Financial breakdown.
+- Trend charts.
+- Unusual expense indicators.
+- Vacancy cost.
+- Maintenance cost.
+
+Every metric must have:
+- Definition.
+- Calculation source.
+- Reporting period.
+- Last updated date.
+
+Do not fabricate ROI or investment returns.
+
+All calculations must come from verified backend records.
+
+AI may explain results but must not invent figures.
+
+## USP 2 — BUILDING HEALTH AND PREDICTIVE MAINTENANCE ENGINE
+
+Create an asset management system for buildings.
+
+Asset examples:
+- AC units.
+- Elevators.
+- Pumps.
+- Generators.
+- Fire safety systems.
+- Electrical systems.
+- Water systems.
+- Shared building equipment.
+
+Asset record:
+- Asset ID.
+- Property.
+- Building.
+- Location.
+- Asset type.
+- Manufacturer.
+- Model.
+- Installation date.
+- Warranty.
+- Last service.
+- Next service.
+- Service provider.
+- Maintenance history.
+- Status.
+- Supporting documents.
+
+Features:
+- Preventive maintenance schedules.
+- QR code asset identification.
+- Maintenance history.
+- Recurring failure detection.
+- Warranty alerts.
+- Overdue service alerts.
+- Service records.
+- Technician evidence.
+- Building health overview.
+
+Start with rule-based alerts and historical data.
+
+Only introduce predictive AI after sufficient verified records exist.
+
+## USP 3 — VENDOR ACCOUNTABILITY MARKETPLACE
+
+Expand the existing maintenance provider ecosystem.
+
+Features:
+- Verified vendor directory for authorised owners and administrators.
+- Service categories.
+- Coverage areas.
+- Company profile.
+- Licence and registration documents where applicable.
+- Insurance evidence where applicable.
+- Availability, if supplied.
+- Quotations.
+- Quotation comparison.
+- Owner approval.
+- Work assignment.
+- Response time.
+- Completion time.
+- SLA performance.
+- Before-and-after evidence.
+- Invoice tracking.
+- Verified feedback.
+- Dispute history.
+- Vendor performance reports.
+
+Only verified active vendors can be assigned to new jobs.
+
+Owner retains vendor selection and final closure authority.
+
+Tenants must never receive vendor browsing or vendor selection permissions.
+
+Do not allow paid vendor placement to alter verified performance scores.
+
+## USP 4 — VACANCY REDUCTION ENGINE
+
+Build a leasing performance and vacancy management system.
+
+Features:
+- Vacancy date.
+- Unit readiness status.
+- Cleaning checklist.
+- Maintenance readiness.
+- Inspection readiness.
+- Listing preparation.
+- Listing publication.
+- Enquiry monitoring.
+- Viewing conversion.
+- Offer conversion.
+- Negotiation tracking.
+- Lease completion.
+- Agent follow-up alerts.
+
+Display:
+- Days vacant.
+- Potential vacancy loss.
+- Enquiry response time.
+- Enquiry-to-viewing conversion.
+- Viewing-to-offer conversion.
+- Offer-to-lease conversion.
+- Vacancy duration trends.
+- Agent pipeline performance.
+
+Allow property companies to identify bottlenecks.
+
+Any suggested market rent must be supported by relevant data and clearly labelled as an estimate.
+
+## USP 5 — DIGITAL PROPERTY CONDITION PASSPORT
+
+Build a permanent property condition history.
+
+Features:
+- Move-in inspection.
+- Move-out inspection.
+- Periodic inspection.
+- Room-by-room checklist.
+- Timestamped photographs.
+- Comments.
+- Previous condition comparison.
+- Maintenance history linkage.
+- Tenant acknowledgement.
+- Owner review.
+- Agent review.
+- Downloadable report.
+
+Inspection categories:
+- Walls.
+- Floors.
+- Ceilings.
+- Doors.
+- Windows.
+- Plumbing.
+- Electrical.
+- AC.
+- Kitchen.
+- Bathrooms.
+- Appliances.
+- Furniture.
+- Parking.
+- General condition.
+
+Each item:
+- No Issue.
+- Repair Required.
+- Damage/Complaint Observed.
+- Not Applicable.
+
+If damage or repair is selected, require details and evidence.
+
+Never automatically preselect a declaration that the property has no issues.
+
+Link identified issues to Maintenance.
+
+Do not automatically determine legal liability or deposit deductions.
+
+## USP 6 — MULTILINGUAL AI OPERATIONS ASSISTANT
+
+Build an operational assistant, not a generic chatbot.
+
+Support English and Arabic.
+
+Example questions:
+- Which leases expire in the next 60 days?
+- Which properties have the highest maintenance expenses?
+- Show all unresolved urgent maintenance requests.
+- Summarise the financial performance of this property.
+- Which units have been vacant for more than 30 days?
+- Which documents are due for expiry?
+- Summarise this lease.
+- Prepare a maintenance report.
+- Draft an owner notification.
+
+Capabilities:
+- Document extraction.
+- Lease information extraction.
+- Maintenance categorisation.
+- Property description drafts.
+- Communication drafts.
+- CRM summaries.
+- Financial explanations.
+- Operational summaries.
+- Natural language document search.
+
+All AI operations must obey user permissions.
+
+Do not allow AI to:
+- Approve legal documents.
+- Approve payments.
+- Select vendors.
+- Override owner decisions.
+- Change RBAC.
+- Invent financial data.
+- Make binding legal conclusions.
+
+Use human approval for consequential actions.
+
+## USP 7 — OWNER CROSS-PROPERTY CONTROL CENTRE
+
+Provide owners with one consolidated portfolio view.
+
+Features:
+- Multiple properties.
+- Multiple buildings.
+- Multiple units.
+- Property-wise agents.
+- Consolidated income.
+- Consolidated expenses.
+- Maintenance overview.
+- Lease expiry overview.
+- Document expiry.
+- Pending approvals.
+- Property performance comparison.
+- Agent activity.
+- Owner-authorised representatives.
+
+Protect ownership boundaries.
+
+An owner must not see another owner's private data.
+
+## USP 8 — UTILITY AND CONSUMPTION MONITORING
+
+Features:
+- Electricity consumption.
+- Water consumption.
+- Unit-level consumption where available.
+- Building-level consumption.
+- Common-area consumption.
+- Monthly bill records.
+- Historical comparison.
+- Unusual consumption alerts.
+- Utility expense trends.
+- Optional smart meter integration.
+
+Start with manual entry and supported imports.
+
+Do not pretend smart-meter integrations exist until configured.
+
+## USP 9 — PROPERTY ONBOARDING AND DATA MIGRATION
+
+Create a migration centre to help companies move from spreadsheets and legacy systems.
+
+Features:
+- Excel import.
+- CSV import.
+- Property import.
+- Unit import.
+- Owner import.
+- Tenant import.
+- Lease import.
+- Bulk document upload.
+- Duplicate detection.
+- Missing field detection.
+- Data validation.
+- Import preview.
+- Error report.
+- Migration history.
+- Import rollback where technically safe.
+
+Display:
+- Total records.
+- Valid records.
+- Failed records.
+- Duplicate records.
+- Imported records.
+- Pending review.
+
+Never silently overwrite existing records.
+
+## USP 10 — PROPERTY OPERATIONS BENCHMARKING
+
+Design an optional future module.
+
+Potential comparisons:
+- Occupancy.
+- Vacancy duration.
+- Maintenance expenses per unit.
+- Maintenance response time.
+- Rent collection.
+- Lease renewal.
+- Enquiry conversion.
+
+Use only appropriately anonymised, permissioned and sufficiently aggregated data.
+
+Do not expose another owner's identifiable financial or property data.
+
+Clearly label benchmarks as unavailable when there is insufficient data.
+
+## USP 11 — GCC COMPLIANCE INTELLIGENCE
+
+Build a jurisdiction-aware compliance workspace.
+
+Support configurable:
+- Qatar.
+- UAE.
+- Dubai.
+- Abu Dhabi.
+- Other applicable jurisdictions.
+
+Features:
+- Compliance checklist.
+- Applicable rule.
+- Responsible person.
+- Due date.
+- Document requirement.
+- Verification status.
+- Review status.
+- Evidence.
+- Reference number.
+- Fee where officially verified.
+- Receipt.
+- History.
+- Exception approval.
+
+Do not hardcode one universal checklist for all jurisdictions.
+
+Do not claim government approval or automatic submission.
+
+Legal rules must be verified and maintained through qualified review.
+
+## USP 12 — INTEGRATION HUB
+
+Prepare an integration management area for:
+- Payment gateways.
+- Accounting software.
+- Email.
+- SMS.
+- Push notifications.
+- Approved WhatsApp Business services.
+- Digital signature services.
+- Identity verification.
+- Listing portals.
+- Document storage.
+- Smart building systems.
+- External reporting.
+
+Features:
+- Integration status.
+- Sync history.
+- Failure history.
+- Retry.
+- Webhooks.
+- API configuration.
+- Permission scopes.
+- Audit history.
+
+Never expose secret credentials in the UI.
+
+---
+
+# PART 10 — OWNER EXPERIENCE
+
+Purpose:
+
+Give owners control over their own properties, tenants, leases, financial performance, maintenance decisions and vendors.
+
+Dashboard:
+- My Properties.
+- Units.
+- Occupied.
+- Vacant.
+- Occupancy.
+- Active Tenants.
+- Active Leases.
+- Expiring Leases.
+- Rent Due.
+- Rent Collected.
+- Outstanding Rent.
+- Expenses.
+- Maintenance.
+- Pending Vendor Selection.
+- Profitability Overview.
+
+Navigation:
+1. Dashboard.
+2. My Properties.
+3. Property Portfolio Map.
+4. Buildings and Units.
+5. Tenants.
+6. Leases.
+7. Maintenance.
+8. Verified Vendors.
+9. Financial Management.
+10. Documents.
+11. Reports.
+12. CRM, if enabled.
+13. Notifications.
+14. Settings.
+
+## Property registration
+
+Allow owners to register properties using a multi-step form.
+
+Step 1: Basic details.
+- Name.
+- Category.
+- Type.
+- Description.
+- Status.
+
+Step 2: Address.
+- Country.
+- City.
+- Area.
+- Street.
+- Building.
+- Zone.
+- Full address.
+- Map location.
+
+Step 3: Specifications.
+- Area.
+- Floors.
+- Units.
+- Bedrooms.
+- Bathrooms.
+- Unit types.
+- Parking.
+
+Step 4: Amenities.
+- Pool.
+- Gym.
+- Parking.
+- Security.
+- CCTV.
+- Elevator.
+- Garden.
+- Balcony.
+- Play area.
+- Reception.
+- Maintenance.
+- Custom amenities.
+
+Step 5: Images.
+- Multiple uploads.
+- Cover image.
+- Reorder.
+- Preview.
+- Remove.
+
+Step 6: Ownership and documents.
+
+Step 7: Review and submit.
+
+Verification states:
+- Draft.
+- Submitted.
+- Under Review.
+- More Information Required.
+- Verified.
+- Rejected.
+- Active.
+
+## Owner-controlled maintenance
+
+The owner must:
+- Review complaints.
+- View complaint evidence.
+- Browse verified providers.
+- Compare quotations.
+- Select a provider.
+- Assign work.
+- Review progress.
+- Review completion evidence.
+- Review invoice.
+- Approve or dispute.
+- Reopen.
+- Escalate.
+- Close.
+
+Do not transfer these owner-controlled decisions to tenants or maintenance providers.
+
+---
+
+# PART 11 — TENANT EXPERIENCE
+
+Build a simple, mobile-first tenant experience.
+
+Dashboard:
+- My Property.
+- Unit Details.
+- Lease Status.
+- Lease Expiry.
+- Next Rent Due.
+- Rent Amount.
+- Payment History.
+- Outstanding Balance.
+- Maintenance.
+- Pending Documents.
+- Notifications.
+
+Navigation:
+1. Dashboard.
+2. My Tenancy.
+3. My Lease.
+4. Payments.
+5. Documents.
+6. Property Discovery.
+7. Wishlist.
+8. Statements.
+9. Maintenance.
+10. Inspections.
+11. Feedback.
+12. Notifications.
+13. Profile.
+
+## Property discovery and wishlist
+
+Allow tenants to search available properties.
+
+Filters:
+- Location.
+- Category.
+- Type.
+- Price.
+- Bedrooms.
+- Bathrooms.
+- Area.
+- Amenities.
+- Availability.
+
+Cards:
+- Photo.
+- Location.
+- Rent.
+- Beds.
+- Baths.
+- Area.
+- Amenities.
+- Status.
+- View.
+- Wishlist.
+- Proceed.
+
+Wishlist:
+- Add/remove.
+- Compare.
+- Check availability.
+- View.
+- Proceed.
+
+## Property reservation / locking
+
+Create:
+1. Availability check.
+2. Unit selection.
+3. Terms display.
+4. Reservation request.
+5. Owner notification.
+6. Approval or rejection.
+7. Reservation expiry.
+8. Conversion to tenancy.
+
+Statuses:
+- Request Submitted.
+- Awaiting Owner Approval.
+- Temporarily Reserved.
+- Documents Pending.
+- Approved.
+- Rejected.
+- Reservation Expired.
+- Cancelled.
+- Converted to Tenancy.
+
+Locking a property is not the same as signing a lease or activating a tenancy.
+
+Prevent conflicting active reservations.
+
+## Tenant onboarding
+
+Allow a limited onboarding portal before full tenancy activation.
+
+Workflow:
+1. Invitation.
+2. Document checklist.
+3. Document submission.
+4. Validation.
+5. Review.
+6. More information request.
+7. Approval.
+8. Owner enables contract.
+9. Tenant reviews contract.
+10. Signature or acknowledgement.
+11. Applicable registration.
+12. Payment/deposit recording.
+13. Move-in inspection.
+14. Handover.
+15. Active tenancy.
+
+Do not open the full tenant dashboard before the configured activation conditions are met.
+
+## Monthly and yearly tenant statements
+
+Provide monthly and yearly statements.
+
+Display:
+- Opening balance.
+- Rent charge.
+- Due date.
+- Payment date.
+- Amount paid.
+- Outstanding.
+- Approved charges.
+- Credits.
+- Closing balance.
+- Payment status.
+- Transaction reference.
+- Receipt.
+
+Provide:
+- Monthly selector.
+- Year selector.
+- Annual summary.
+- Monthly breakdown.
+- Preview.
+- Download.
+- Print.
+
+Statements must be read-only for tenants.
+
+Generate them from ledger records, not hardcoded display values.
+
+## Lease expiry alerts
+
+Configurable alerts, with suggested defaults:
+- 60 days.
+- 30 days.
+- 15 days.
+- 7 days.
+
+Statuses:
+- Active.
+- Expiring.
+- Expired.
+
+Keep the intervals configurable.
+
+## Maintenance complaints
+
+Allow tenants to:
+- Create complaints.
+- Select category.
+- Enter description.
+- Select preferred appointment time.
+- Upload photographs.
+- Submit.
+- Track status.
+- View authorised provider contact information after owner assignment.
+- Review evidence.
+- Confirm completion.
+- Dispute incomplete work.
+
+Categories:
+- Plumbing.
+- Electrical.
+- HVAC.
+- Civil.
+- Painting.
+- Carpentry.
+- Cleaning.
+- Pest control.
+- Appliances.
+- General.
+- Other.
+
+Priority:
+- Low.
+- Medium.
+- High.
+- Urgent.
+
+Owner or authorised agent must confirm operational priority.
+
+Tenants cannot select providers.
+
+## Tenant inspection
+
+Create an inspection checklist linked to Maintenance.
+
+Each item:
+- No Issue.
+- Repair Required.
+- Damage/Complaint Observed.
+- N/A.
+
+Allow comments and photographs.
+
+Require an explanation and evidence for reported issues.
+
+Allow:
+- Draft.
+- Submit.
+- Review.
+- Action Required.
+- Resolved.
+- Completed.
+
+## Feedback
+
+Allow verified tenants to review:
+- Property condition.
+- Cleanliness.
+- Amenities.
+- Maintenance response.
+- Owner communication.
+- Owner responsiveness.
+- Issue resolution.
+- Professional conduct.
+- Overall experience.
+
+Include:
+- Rating.
+- Written feedback.
+- Date.
+- Property.
+- Tenancy.
+- Relevant issue reference.
+
+Prevent fake reviews and apply moderation.
+
+---
+
+# PART 12 — MAINTENANCE PROVIDER EXPERIENCE
+
+Dashboard:
+- New Assignments.
+- Assigned Work Orders.
+- Scheduled.
+- In Progress.
+- Completed.
+- Pending Evidence.
+- Pending Invoices.
+
+Navigation:
+1. Dashboard.
+2. Work Orders.
+3. Schedule.
+4. Property Details.
+5. Evidence.
+6. Invoices.
+7. Job History.
+8. Notifications.
+9. Profile.
+
+Work order details:
+- Work order number.
+- Property.
+- Unit.
+- Location.
+- Complaint category.
+- Description.
+- Photos.
+- Priority.
+- Assigned date.
+- Appointment.
+- Authorised contact.
+- Status.
+
+Actions:
+- Acknowledge.
+- Schedule.
+- Update appointment.
+- Mark in progress.
+- Add notes.
+- Upload before/after images.
+- Upload completion evidence.
+- Upload invoice.
+- Submit for tenant confirmation.
+
+Providers can access only assigned work orders.
+
+They cannot:
+- Select assignments.
+- Browse all properties.
+- Browse unrelated tenant data.
+- Approve their own invoices.
+- Close the owner's complaint.
+
+Support separate technician accounts under a provider company.
+
+---
+
+# PART 13 — COMPLETE LEASING WORKFLOW
+
+Implement the complete workflow:
+
+1. Property registration.
+2. Authority verification.
+3. Listing preparation.
+4. Marketing.
+5. Enquiry.
+6. Lead qualification.
+7. Viewing.
+8. Offer.
+9. Negotiation.
+10. Owner approval.
+11. Tenant documents.
+12. Tenant verification.
+13. Lease preparation.
+14. Lease review.
+15. Owner approval.
+16. Tenant approval.
+17. Signature.
+18. Applicable registration.
+19. Initial payment and deposit.
+20. Move-in inspection.
+21. Handover.
+22. Active tenancy.
+
+Support:
+- Renewal.
+- Amendment.
+- Termination.
+- Move-out.
+- Deposit reconciliation.
+
+Retain lease versions and history.
+
+Do not update a lease as renewed until the renewal is approved and completed.
+
+Do not treat an uploaded contract as signed or registered.
+
+---
+
+# PART 14 — DOCUMENT MANAGEMENT
+
+Create a property-centric document system.
+
+Categories:
+- Ownership.
+- Property registration.
+- Property information.
+- Tenancy contracts.
+- Tenant documents.
+- Rental statements.
+- Receipts.
+- Maintenance invoices.
+- Inspection reports.
+- Compliance.
+- Other.
+
+Fields:
+- Document ID.
+- Name.
+- Category.
+- Property.
+- Unit.
+- Related user.
+- Upload date.
+- Expiry date.
+- Status.
+- Version.
+- Access permissions.
+
+Statuses:
+- Required.
+- Not Submitted.
+- Submitted.
+- Under Review.
+- More Information Required.
+- Rejected.
+- Approved.
+- Expired.
+
+## Document preview
+
+Preview first.
+
+Show:
+- Document name.
+- Category.
+- Status.
+- Upload date.
+- Related property.
+- Related tenancy.
+- PDF preview.
+- Page navigation.
+- Zoom.
+- Page count.
+- Fit controls.
+
+Place the download action below or after the preview.
+
+Support PDF and common image formats.
+
+For unsupported formats, show an informative screen and download action.
+
+Do not pretend that unsupported files can be previewed.
+
+Use private storage and expiring access links in the production architecture.
+
+Keep originals protected.
+
+---
+
+# PART 15 — SAMPLE DOCUMENTS AND STATEMENT LIBRARY
+
+IMPORTANT: Populate the prototype with complete, internally consistent demonstration records.
+
+Do not leave the application empty.
+
+Do not use random figures that contradict each other.
+
+All demonstration documents must be marked:
+
+"DEMONSTRATION DATA — NOT A LEGAL DOCUMENT OR FINANCIAL RECORD"
+
+Use fictional names and fictional document references.
+
+Do not use real personal identity numbers, real signatures or actual private documents.
+
+## 15.1 Sample Qatar property records
+
+Create a fictional Qatar portfolio.
+
+Example property:
+
+Property ID: QAT-PROP-001
+
+Name: West Bay Residences
+
+Country: Qatar
+
+City: Doha
+
+Area: West Bay
+
+Property type: Residential Apartment Building
+
+Total units: 40
+
+Occupied units: 34
+
+Vacant units: 6
+
+Occupancy: 85%
+
+Currency: QAR
+
+Create:
+- Property profile.
+- Ownership record.
+- Unit register.
+- Property registration document sample.
+- Property information sheet.
+- Building asset register.
+- Property condition report.
+
+## 15.2 Sample UAE property records
+
+Create a fictional UAE portfolio.
+
+Property ID: UAE-PROP-001
+
+Name: Marina Heights Residences
+
+Country: UAE
+
+City: Dubai
+
+Area: Dubai Marina
+
+Property type: Residential Apartment Building
+
+Total units: 30
+
+Occupied units: 25
+
+Vacant units: 5
+
+Occupancy: 83.33%
+
+Currency: AED
+
+Create:
+- Property profile.
+- Ownership record.
+- Unit register.
+- Property information sheet.
+- Building asset register.
+- Property condition report.
+
+Clearly separate Qatar and UAE records.
+
+Never mix QAR and AED in the same calculation without an explicit exchange-rate conversion and date.
+
+## 15.3 Sample tenancy contract
+
+Create a fictional, clearly labelled sample tenancy agreement.
+
+Include:
+- Contract reference.
+- Property ID.
+- Property name.
+- Unit number.
+- Owner name.
+- Tenant name.
+- Start date.
+- End date.
+- Annual rent.
+- Monthly equivalent.
+- Payment frequency.
+- Security deposit.
+- Contract status.
+- Registration status.
+- Special conditions.
+- Maintenance responsibilities.
+- Signatory placeholders.
+- Version.
+- Created date.
+- Approval history.
+
+Include a visible disclaimer:
+
+"Illustrative template only. Not a substitute for a jurisdiction-approved tenancy contract or legal review."
+
+## 15.4 Sample tenant onboarding checklist
+
+Include:
+- Invitation.
+- Accepted identification document.
+- Contact information.
+- Required supporting documents.
+- Lease review.
+- Signature status.
+- Applicable registration evidence.
+- Initial payment.
+- Deposit.
+- Move-in inspection.
+- Handover.
+
+Show completion and outstanding items.
+
+Do not imply every document is universally required in every jurisdiction.
+
+## 15.5 Sample monthly tenant statement
+
+Create a complete monthly statement with:
+- Statement ID.
+- Tenant name.
+- Property.
+- Unit.
+- Period.
+- Currency.
+- Opening balance.
+- Rent charge.
+- Approved charges.
+- Payments.
+- Credits.
+- Closing balance.
+- Payment due date.
+- Payment status.
+- Transaction references.
+- Receipt references.
+
+Use a coherent example.
+
+Example in QAR:
+
+Opening balance: QAR 0.00
+
+Monthly rent charge: QAR 6,000.00
+
+Approved maintenance charge: QAR 0.00
+
+Payment received: QAR 6,000.00
+
+Closing balance: QAR 0.00
+
+Payment status: Paid
+
+This must be generated from the same underlying demonstration ledger records used by the financial dashboard.
+
+## 15.6 Sample yearly tenant statement
+
+Include:
+- Annual rent billed.
+- Annual payments.
+- Approved additional charges.
+- Credits.
+- Outstanding amount.
+- Monthly breakdown.
+- Payment dates.
+- Receipt references.
+- Annual closing balance.
+
+Make the annual total equal the sum of the monthly ledger records.
+
+## 15.7 Sample owner financial statement
+
+Create a professional owner statement.
+
+Include:
+- Owner.
+- Property.
+- Reporting period.
+- Currency.
+- Opening balance.
+- Rent billed.
+- Rent collected.
+- Outstanding rent.
+- Operating expenses.
+- Maintenance expenses.
+- Management charges, if applicable.
+- Net operating income.
+- Closing balance.
+- Transaction list.
+- Expense breakdown.
+- Supporting invoices.
+- Statement generation date.
+
+Separate cash collected from rent billed.
+
+Do not treat outstanding rent as collected income.
+
+## 15.8 Sample property cash-flow statement
+
+Include:
+- Opening cash balance.
+- Rental receipts.
+- Other income.
+- Operating expenses.
+- Maintenance costs.
+- Other approved expenses.
+- Net cash movement.
+- Closing cash balance.
+
+All totals must reconcile.
+
+## 15.9 Sample maintenance work order
+
+Include:
+- Work order ID.
+- Complaint ID.
+- Property.
+- Unit.
+- Tenant.
+- Category.
+- Description.
+- Priority.
+- Assigned provider.
+- Assigned technician.
+- Scheduled date.
+- Start date.
+- Completion date.
+- Before photos.
+- After photos.
+- Work notes.
+- Invoice.
+- Tenant confirmation.
+- Owner approval.
+- Final status.
+
+## 15.10 Sample maintenance quotation and invoice
+
+Quotation:
+- Vendor.
+- Quote number.
+- Property.
+- Work order.
+- Description.
+- Labour.
+- Materials.
+- Taxes, where applicable and configured.
+- Total.
+- Validity.
+- Owner approval status.
+
+Invoice:
+- Invoice number.
+- Vendor.
+- Property.
+- Work order.
+- Line items.
+- Amount.
+- Tax treatment.
+- Total.
+- Issue date.
+- Due date.
+- Payment status.
+- Receipt reference.
+
+Do not assume one tax treatment applies in both countries.
+
+## 15.11 Sample inspection report
+
+Include:
+- Inspection ID.
+- Property.
+- Unit.
+- Inspection type.
+- Date.
+- Inspector.
+- Tenant.
+- Checklist.
+- Condition.
+- Comments.
+- Photographs.
+- Reported issues.
+- Linked maintenance tickets.
+- Tenant acknowledgement.
+- Owner review.
+- Final status.
+
+## 15.12 Sample broker profile documents
+
+Create fictional examples:
+- Professional profile.
+- Licence information placeholder.
+- Licence verification status.
+- Experience summary.
+- Assigned properties.
+- Verified transaction history.
+- Owner review.
+- Tenant review.
+
+Clearly label fictional demonstration profiles.
+
+Do not display invented government verification as genuine.
+
+## 15.13 Sample compliance register
+
+Create separate Qatar and UAE examples.
+
+Fields:
+- Compliance reference.
+- Jurisdiction.
+- Property.
+- Requirement.
+- Applicability.
+- Responsible user.
+- Due date.
+- Status.
+- Supporting evidence.
+- Reference number.
+- Review date.
+- Notes.
+
+Clearly mark the records as demonstration data requiring legal validation.
+
+## 15.14 Sample document library
+
+Create sample downloadable or previewable document files where the environment supports file creation.
+
+Include:
+1. Sample tenancy agreement.
+2. Sample monthly tenant statement.
+3. Sample yearly tenant statement.
+4. Sample owner statement.
+5. Sample cash-flow report.
+6. Sample property information sheet.
+7. Sample maintenance work order.
+8. Sample vendor quotation.
+9. Sample maintenance invoice.
+10. Sample move-in inspection.
+11. Sample move-out inspection.
+12. Sample compliance checklist.
+13. Sample broker profile.
+14. Sample asset maintenance history.
+
+If real PDF generation is not available, build realistic document preview screens using structured demonstration records.
+
+Never show a download action that points to a nonexistent file.
+
+---
+
+# PART 16 — FINANCIAL MANAGEMENT
+
+Create a complete financial management system.
+
+Features:
+- Rent schedules.
+- Rent due.
+- Rent collected.
+- Outstanding rent.
+- Deposits.
+- Expenses.
+- Maintenance expenses.
+- Vendor invoices.
+- Owner statements.
+- Tenant statements.
+- Cash flow.
+- Property-wise profitability.
+- Transaction history.
+- Receipts.
+- Reconciliation.
+- Refund status.
+
+Payment integration architecture must support:
+- Payment initiation.
+- Server-side verification.
+- Verified webhooks.
+- Transaction references.
+- Receipt generation.
+- Failed payment handling.
+- Refund workflow.
+- Reconciliation.
+
+Never store card data directly.
+
+Do not claim a payment gateway is integrated unless it is configured and verified.
+
+Financial statements must use a consistent ledger source.
+
+---
+
+# PART 17 — CRM
+
+CRM must remain optional and administrator-controlled.
+
+Features:
+- Leads.
+- Contacts.
+- Organisations.
+- Pipeline.
+- Follow-ups.
+- Tasks.
+- Appointments.
+- Notes.
+- Communication history.
+- Lead source.
+- Conversion reports.
+
+Only display CRM to users with active entitlement.
+
+---
+
+# PART 18 — NOTIFICATIONS
+
+Support UI for:
+- In-app.
+- Email.
+- SMS.
+- Push.
+- Approved WhatsApp Business integrations.
+
+Notifications:
+- Enquiries.
+- Viewings.
+- Lease approvals.
+- Lease expiry.
+- Rent due.
+- Payment.
+- Complaints.
+- Vendor assignment.
+- Work updates.
+- Disputes.
+- Inspections.
+- Compliance.
+- Document expiry.
+- Software health.
+
+Include:
+- Title.
+- Description.
+- Date.
+- Priority.
+- Related entity.
+- Read/unread.
+- Deep link.
+- Preferences.
+- History.
+
+Do not claim that an ordinary app notification constitutes statutory legal notice.
+
+---
+
+# PART 19 — RESPONSIVE DESIGN
+
+Support:
+
+Desktop: 1440px and above.
+
+Laptop: 1024px–1439px.
+
+Tablet: 768px–1023px.
+
+Mobile: 320px–767px.
+
+Desktop:
+- Sidebar.
+- Top navigation.
+- Multi-column dashboard.
+- Data tables.
+- Charts.
+- Map split view.
+
+Tablet:
+- Collapsible sidebar.
+- Adaptive grids.
+- Responsive tables.
+- Collapsible map/list.
+
+Mobile:
+- Compact navigation.
+- Drawer or bottom navigation.
+- Single-column layouts.
+- Touch-friendly controls.
+- Bottom sheets.
+- Stacked cards.
+- Optimised forms.
+- No horizontal overflow.
+
+Test all five roles.
+
+---
+
+# PART 20 — ARABIC AND ENGLISH LOCALISATION
+
+Provide complete English and Arabic support.
+
+English:
+- LTR.
+
+Arabic:
+- RTL.
+- Right-side navigation.
+- Correct text alignment.
+- Mirrored directional icons.
+- Logical CSS properties.
+- Correct Arabic font.
+- Localised dates.
+- Localised currency.
+- Correct mixed-direction text.
+
+The language switch must update the entire application.
+
+Keep email addresses, IDs and phone numbers readable in LTR format within Arabic screens.
+
+---
+
+# PART 21 — SECURITY, ACCESSIBILITY AND PERFORMANCE
+
+## Security architecture
+
+Prepare for:
+- Backend RBAC.
+- Company-level tenant isolation.
+- MFA.
+- TLS.
+- Encryption at rest.
+- Private document storage.
+- Expiring document URLs.
+- Malware scanning.
+- Audit logs.
+- Rate limiting.
+- Secure session handling.
+- Payment webhook verification.
+- Backups.
+- Disaster recovery.
+
+Do not rely on frontend permissions alone.
+
+## Accessibility
+
+Implement:
+- Keyboard navigation.
+- Focus states.
+- Good contrast.
+- Accessible labels.
+- Screen-reader-friendly controls.
+- Reduced motion.
+- Responsive text.
+
+## SEO
+
+Public pages:
+- Semantic HTML.
+- Unique title.
+- Meta description.
+- Canonical URLs.
+- Structured data where appropriate.
+- Sitemap.
+- Robots configuration.
+- Image optimisation.
+- Arabic and English alternate URLs.
+
+Private dashboards, documents and login pages must not be indexed.
+
+## Performance
+
+Target:
+- LCP <= 2.5 seconds.
+- INP <= 200 milliseconds.
+- CLS <= 0.1.
+
+Use:
+- Lazy loading.
+- Image optimisation.
+- Code splitting.
+- Efficient rendering.
+- Pagination.
+- Caching where appropriate.
+- Optimised charts.
+- Reduced unnecessary animations.
+
+---
+
+# PART 22 — INTERACTION AND WORKFLOW QUALITY
+
+Create reusable components for:
+- Sidebar.
+- Header.
+- Breadcrumbs.
+- Dashboard cards.
+- Tables.
+- Search.
+- Filters.
+- Dropdowns.
+- Date pickers.
+- Modals.
+- Confirmation dialogs.
+- File uploads.
+- Document preview.
+- Status badges.
+- Timelines.
+- Charts.
+- Notifications.
+- Pagination.
+- Loading skeletons.
+- Empty states.
+- Error states.
+- Permission-denied screens.
+
+Every action must work or clearly indicate that an external backend integration is pending.
+
+Forms must validate.
+
+Search must filter data.
+
+Filters must change results.
+
+Tabs must switch content.
+
+Tables must sort and paginate.
+
+Navigation must work.
+
+The same underlying record must display consistent information across all relevant screens.
+
+---
+
+# PART 23 — DATA CONSISTENCY AND BUSINESS RULES
+
+These rules are mandatory.
+
+1. Use the same property ID throughout the application.
+2. Use the same unit ID in leases, maintenance and statements.
+3. Link each tenancy to the correct tenant, property and unit.
+4. Link maintenance work orders to their original complaints.
+5. Link vendor invoices to work orders.
+6. Link payments to ledger transactions.
+7. Generate statements from ledger records.
+8. Calculate occupancy from unit records.
+9. Calculate vacancy from unit availability.
+10. Calculate broker performance only from verified transactions.
+11. Do not fabricate ratings.
+12. Keep Qatar and UAE currency separate.
+13. Preserve lease versions.
+14. Do not treat draft contracts as signed.
+15. Do not treat reservation as tenancy activation.
+16. Do not allow tenants to select vendors.
+17. Do not allow providers to close owner complaints.
+18. Do not expose private owner financial records to tenants.
+19. Enforce property-level document access.
+20. Enforce role-based record access.
+
+## Standard status colours
+
+Green:
+- Active.
+- Completed.
+- Approved.
+- Renewed.
+
+Yellow:
+- Expiring.
+- Warning.
+- Requires attention.
+
+Red:
+- Expired.
+- Critical.
+- Rejected, where appropriate.
+
+Grey:
+- Draft.
+- Pending.
+- Cancelled.
+- Terminated.
+
+Pending approval must not appear as completed.
+
+Draft must not appear as active.
+
+---
+
+# PART 24 — DEVELOPMENT EXECUTION PLAN
+
+Do not attempt to generate a large number of disconnected screens in one uncontrolled step.
+
+Develop in structured phases while preserving the same application architecture.
+
+Phase 1:
+- Inspect existing project.
+- Establish design tokens.
+- Establish shared components.
+- Establish role-based layouts.
+- Establish mock data and service layer.
+
+Phase 2:
+- Authentication.
+- Company Administrator.
+- Property Agent.
+- Owner.
+- Tenant.
+- Maintenance Provider.
+
+Phase 3:
+- Property Explorer.
+- Interactive map.
+- Property details.
+- Broker Directory.
+- Broker profiles.
+
+Phase 4:
+- Leasing.
+- Tenant onboarding.
+- Reservation.
+- Maintenance.
+- Inspections.
+- Vendor accountability.
+
+Phase 5:
+- Documents.
+- Statements.
+- Financial management.
+- Property profitability.
+
+Phase 6:
+- Building Health.
+- Vacancy Reduction.
+- Compliance Intelligence.
+- AI Operations Assistant.
+
+Phase 7:
+- CRM.
+- Integrations.
+- Notifications.
+- Reports.
+- Software Health.
+
+Phase 8:
+- Arabic.
+- RTL.
+- Responsive testing.
+- Accessibility.
+- Performance.
+- Quality assurance.
+
+If the existing project already contains any phase, preserve it and continue from the existing implementation.
+
+---
+
+# PART 25 — FINAL ACCEPTANCE TESTS
+
+Before declaring the prototype complete, verify the following.
+
+## Role tests
+
+- Exactly five primary roles exist.
+- Property Manager / Broker is renamed Property Agent throughout.
+- Broker Directory exists inside the Property Agent experience.
+- Broker profiles do not create an unintended sixth role.
+- Role-specific navigation works.
+- Restricted routes cannot be opened through normal UI navigation.
+- Sample role permissions are enforced in the frontend prototype.
+
+## Property tests
+
+- Property list works.
+- Search works.
+- Filters work.
+- Sorting works.
+- Map markers render.
+- Marker selection updates the property card.
+- Card selection updates the map.
+- Property preview opens.
+- Full property profile opens.
+- Map works responsively.
+
+## Broker tests
+
+- Broker search works.
+- Filters work.
+- Sorting works.
+- Profile opens.
+- Licence status is displayed honestly.
+- Owner and tenant reviews are separated.
+- Unverified performance data is not presented as verified.
+
+## Leasing tests
+
+- Enquiry can be created.
+- Viewing can be scheduled.
+- Offer can be recorded.
+- Owner approval is represented.
+- Tenant onboarding progresses.
+- Document requirements are visible.
+- Contract activation is controlled.
+- Reservation does not automatically activate tenancy.
+
+## Maintenance tests
+
+- Tenant can submit complaint.
+- Owner can review.
+- Owner can select provider.
+- Provider can update work.
+- Provider can upload evidence.
+- Tenant can confirm or dispute.
+- Owner can close or reopen.
+
+## Financial tests
+
+- Monthly statement totals reconcile.
+- Annual statement totals equal monthly records.
+- Owner statement totals reconcile.
+- Cash-flow opening and closing balances reconcile.
+- Outstanding rent is not counted as collected rent.
+- QAR and AED are not mixed.
+- Dashboard totals match source records.
+
+## Document tests
+
+- Document previews work for supported files.
+- Unsupported files are handled honestly.
+- Download actions point to existing files.
+- Document access is role-appropriate.
+- Document versions are retained.
+
+## Responsive tests
+
+Test:
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+- Arabic RTL.
+- English LTR.
+
+Verify no horizontal overflow or broken navigation.
+
+## Final quality tests
+
+- No dead buttons.
+- No broken routes.
+- No inconsistent sample records.
+- No fabricated integrations.
+- No fake customer testimonials.
+- No false licence verification.
+- No invented financial performance.
+- No fake government approvals.
+- No permission leakage.
+- No missing loading, empty or error states.
+
+---
+
+# FINAL DELIVERY REQUIREMENT
+
+Deliver a complete, premium, interactive PMA prototype with:
+
+- Premium Qatar and Dubai landing experience.
+- Five role-based application experiences.
+- Property Agent terminology throughout.
+- Broker Directory and professional profiles.
+- Interactive Property Explorer.
+- Owner portfolio management.
+- Tenant portal.
+- Maintenance provider portal.
+- End-to-end leasing.
+- Tenant onboarding.
+- Reservation workflow.
+- Owner-controlled vendor management.
+- Digital property condition passport.
+- Building Health Engine.
+- Vacancy Reduction Engine.
+- Property Profitability Intelligence.
+- GCC Compliance Intelligence.
+- Financial management.
+- Monthly and annual statements.
+- Sample document library.
+- Optional CRM.
+- AI Operations Assistant interface.
+- Notifications.
+- Reports.
+- Software Health.
+- English and Arabic.
+- Full RTL.
+- Responsive layouts.
+- API-ready architecture.
+
+The final product must communicate the quality of a serious international property technology company.
+
+Do not optimise for the number of generated screens.
+
+Optimise for:
+1. Correct business workflows.
+2. Clear role permissions.
+3. Financial and operational accuracy.
+4. Premium UI/UX.
+5. Functional interactions.
+6. Responsive usability.
+7. Consistent data.
+8. Maintainable architecture.
+9. Security.
+10. Measurable customer value.
+
+Build the application as a coherent product, not a collection of unrelated dashboard pages.

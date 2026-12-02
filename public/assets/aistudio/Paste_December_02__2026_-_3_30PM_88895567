@@ -1,0 +1,1467 @@
+USP 3 — VENDOR MARKETPLACE WITH PERFORMANCE ACCOUNTABILITY
+
+6. OBJECTIVE
+
+Create an integrated vendor discovery and accountability platform.
+
+The marketplace must help Company Administrators and Owners discover, compare, approve and monitor maintenance service providers.
+
+It should not be just a list of vendor contact numbers.
+
+It must connect vendors with actual maintenance work orders, quotations, invoices, service records, response times and verified performance.
+
+6.1 Company Administrator vendor marketplace
+
+Create:
+
+Vendor Management → Vendor Marketplace
+
+Display vendor categories:
+
+Plumbing.
+
+Electrical.
+
+HVAC.
+
+Civil works.
+
+Painting.
+
+Carpentry.
+
+Cleaning.
+
+Pest control.
+
+Elevator maintenance.
+
+Fire safety.
+
+Appliance repair.
+
+General maintenance.
+
+Vendor directory cards
+
+Each card should show:
+
+Vendor company name.
+
+Logo.
+
+Service category.
+
+Service regions.
+
+Contact information, subject to permissions.
+
+Verification status.
+
+Licence or registration details where applicable.
+
+Years of operation, if verified.
+
+Average rating.
+
+Completed jobs.
+
+On-time completion rate.
+
+Average response time.
+
+Average resolution time.
+
+Complaint rate.
+
+Do not display fabricated vendor performance metrics.
+
+6.2 Vendor profile
+
+Create a detailed profile containing:
+
+Company information
+
+Company name.
+
+Registration information.
+
+Contact details.
+
+Service regions.
+
+Service categories.
+
+Team capacity.
+
+Operating hours.
+
+Verification information
+
+Business registration evidence.
+
+Applicable trade licences.
+
+Insurance documentation, where required.
+
+Other supporting documents.
+
+Verification status.
+
+Expiry dates.
+
+Performance information
+
+Total assigned work orders.
+
+Completed work orders.
+
+Cancelled work orders.
+
+Average response time.
+
+Average resolution time.
+
+On-time completion rate.
+
+Reopened job rate.
+
+Verified complaints.
+
+Owner ratings.
+
+Service category performance.
+
+6.3 Owner vendor marketplace
+
+Create:
+
+My Properties → Verified Vendors
+
+Owners should be able to:
+
+Browse vendors.
+
+Search by service category.
+
+Filter by location.
+
+Compare verified vendors.
+
+View performance history.
+
+View ratings.
+
+Review previous jobs for their properties where authorised.
+
+View quotations.
+
+Approve vendor selection.
+
+Assign a vendor to a maintenance request.
+
+Review completed work.
+
+Approve or dispute invoices where authorised.
+
+The Owner must retain final vendor-selection authority according to the existing PMA workflow.
+
+6.4 Vendor accountability engine
+
+Track vendor performance from real work orders.
+
+For each job record:
+
+Work order ID.
+
+Vendor.
+
+Property.
+
+Unit or asset.
+
+Assignment date.
+
+Acknowledgement time.
+
+Scheduled time.
+
+Actual arrival time.
+
+Start time.
+
+Completion time.
+
+Quoted amount.
+
+Approved amount.
+
+Final invoice.
+
+Completion evidence.
+
+Tenant confirmation.
+
+Owner decision.
+
+Dispute status.
+
+Reopening history.
+
+Performance calculations
+
+Response Time = Vendor Acknowledgement Time − Assignment Time.
+
+Resolution Time = Completion Time − Work Start or Agreed SLA Start, according to the configured metric.
+
+On-Time Completion Rate = Jobs completed within the agreed deadline ÷ Eligible completed jobs × 100.
+
+Reopened Job Rate = Reopened completed jobs ÷ Eligible completed jobs × 100.
+
+Define exclusions and reporting periods transparently.
+
+Do not punish vendors for delays caused by owner approval, tenant access or other documented external blockers.
+
+6.5 Vendor comparison
+
+Create side-by-side comparison.
+
+Compare:
+
+Price.
+
+Response time.
+
+Completion time.
+
+On-time performance.
+
+Ratings.
+
+Service availability.
+
+Verified credentials.
+
+Reopened job rate.
+
+Allow owners to select a vendor based on their own criteria.
+
+Do not automatically assign the cheapest vendor.
+
+6.6 Vendor review and dispute
+
+Allow authorised users to:
+
+Submit job-specific feedback.
+
+Attach supporting evidence.
+
+Report incomplete work.
+
+Dispute invoices.
+
+Reopen work orders.
+
+Record complaint resolutions.
+
+Only verified work orders should contribute to performance ratings.
+
+Prevent fake or duplicate reviews.
+
+Keep an audit trail of rating changes and disputes.
+
+USP 4 — RENTAL VACANCY REDUCTION ENGINE
+
+7. OBJECTIVE
+
+Build an intelligent vacancy management and rental optimisation system.
+
+The purpose is to reduce the time properties remain vacant, identify units at risk of becoming vacant and help Owners and Company Administrators make better leasing decisions.
+
+This feature should connect property availability, lease expiry, rental pricing, listing performance, enquiries, viewings and tenant retention.
+
+7.1 Company Administrator dashboard
+
+Create:
+
+Property Intelligence → Vacancy Reduction
+
+Display:
+
+Total vacant units.
+
+Total occupied units.
+
+Overall occupancy.
+
+Average vacancy duration.
+
+Units becoming vacant soon.
+
+Units vacant beyond target.
+
+Estimated vacancy revenue loss.
+
+Upcoming lease expiries.
+
+Renewal opportunities.
+
+Active rental listings.
+
+Enquiry-to-viewing conversion.
+
+Viewing-to-offer conversion.
+
+Offer-to-lease conversion.
+
+Provide filters by:
+
+Country.
+
+City.
+
+Region.
+
+Property.
+
+Owner.
+
+Property type.
+
+Vacancy duration.
+
+Rent range.
+
+Lease expiry period.
+
+7.2 Owner vacancy dashboard
+
+Create:
+
+My Properties → Vacancy Intelligence
+
+Display:
+
+Vacant properties and units.
+
+Days vacant.
+
+Estimated rental opportunity.
+
+Current asking rent.
+
+Historical rent.
+
+Similar available units within the owner's portfolio.
+
+Active enquiries.
+
+Upcoming viewings.
+
+Offers received.
+
+Renewal opportunities.
+
+Units at risk of becoming vacant.
+
+7.3 Vacancy risk detection
+
+Identify:
+
+Leases approaching expiry.
+
+Tenants who have submitted termination notices.
+
+Properties with declining enquiry activity.
+
+Properties with repeated unsuccessful viewings.
+
+Listings with low engagement.
+
+Units vacant for extended periods.
+
+Properties with pricing above their recorded comparable range.
+
+Create risk categories:
+
+Low Risk.
+
+Moderate Risk.
+
+High Risk.
+
+Critical.
+
+Every risk classification must display the reason and supporting data.
+
+7.4 Rental pricing intelligence
+
+Provide rental pricing analysis using available internal transaction history and verified market data where connected.
+
+Display:
+
+Current asking rent.
+
+Previous rent.
+
+Actual achieved rent.
+
+Comparable properties.
+
+Comparable unit types.
+
+Location-based trends.
+
+Price difference.
+
+Enquiry volume.
+
+Viewing volume.
+
+Provide suggested rental price ranges.
+
+Clearly identify:
+
+Actual transaction prices.
+
+Advertised prices.
+
+Estimated market ranges.
+
+Never present asking prices as completed transactions.
+
+Do not claim a recommendation is based on market-wide Qatar data if the application only has internal company data.
+
+7.5 Vacancy action recommendations
+
+Create an intelligent recommendation panel.
+
+Examples:
+
+Renew the existing tenancy.
+
+Contact the tenant before lease expiry.
+
+Improve the property listing.
+
+Add higher-quality photographs.
+
+Schedule additional viewings.
+
+Review the rental asking price.
+
+Review unresolved maintenance issues.
+
+Improve property presentation.
+
+Promote the property through authorised channels.
+
+Each recommendation should include:
+
+Property.
+
+Unit.
+
+Reason.
+
+Supporting data.
+
+Expected benefit, if reasonably estimable.
+
+Recommended next action.
+
+Assigned agent.
+
+Status.
+
+Recommendations must not automatically change rent or publish listings without owner approval and applicable authorisation.
+
+7.6 Automated vacancy workflow
+
+Create a configurable workflow:
+
+Lease approaching expiry → Tenant renewal check → Owner decision → Renewal offer or vacancy forecast → Property preparation → Listing preparation → Marketing → Enquiries → Viewings → Offers → Approval → New tenancy.
+
+Provide configurable notification intervals such as 90, 60, 30, 15 and 7 days before lease expiry.
+
+7.7 Vacancy performance analytics
+
+Track:
+
+Average days vacant.
+
+Vacancy rate.
+
+Vacancy loss.
+
+Renewal rate.
+
+Listing-to-enquiry conversion.
+
+Enquiry-to-viewing conversion.
+
+Viewing-to-offer conversion.
+
+Offer-to-lease conversion.
+
+Average time to lease.
+
+Use consistent definitions across Company Administrator and Owner dashboards.
+
+USP 5 — DIGITAL PROPERTY CONDITION REPORT
+
+8. OBJECTIVE
+
+Create a comprehensive digital property condition documentation system.
+
+This feature must allow Company Administrators and Owners to manage property condition records and allow Tenants to view, acknowledge, submit and track condition reports relevant to their own tenancy.
+
+The objective is to create a reliable digital record of property condition before, during and after occupancy.
+
+It should reduce disputes regarding property damage, existing defects, maintenance responsibilities and move-in/move-out condition.
+
+8.1 Company Administrator access
+
+Create:
+
+Property Intelligence → Property Condition Reports
+
+The Company Administrator should be able to oversee authorised property condition reports across the company.
+
+Display:
+
+Total condition reports.
+
+Pending inspections.
+
+Submitted reports.
+
+Reports awaiting acknowledgement.
+
+Reports with unresolved issues.
+
+Completed inspections.
+
+Properties requiring follow-up.
+
+Inspection history.
+
+Filters:
+
+Property.
+
+Building.
+
+Unit.
+
+Owner.
+
+Tenant.
+
+Agent.
+
+Inspection type.
+
+Inspection date.
+
+Report status.
+
+8.2 Owner access
+
+Create:
+
+My Properties → Condition Reports
+
+The Owner can:
+
+View property condition reports.
+
+Create an inspection.
+
+Assign an authorised inspector.
+
+Review inspection results.
+
+View photographs and videos.
+
+Record existing defects.
+
+Review tenant-reported issues.
+
+Request clarification.
+
+Assign maintenance work.
+
+Track resolution.
+
+Approve completed reports.
+
+Generate downloadable reports.
+
+View historical condition comparisons.
+
+8.3 Tenant access
+
+Create:
+
+My Tenancy → Property Condition
+
+The Tenant must be able to:
+
+View the condition report shared for their own property and unit.
+
+View the photographs and inspection notes.
+
+Acknowledge the report.
+
+Submit additional comments.
+
+Identify existing damage or defects.
+
+Upload photographs.
+
+Report issues not included in the original report.
+
+Track issue review.
+
+Track maintenance resolution.
+
+View approved updated reports.
+
+The Tenant must not be able to:
+
+Access other tenants' reports.
+
+Access other owners' properties.
+
+View internal owner comments.
+
+Modify the original signed inspection report.
+
+Delete historical evidence.
+
+Approve financial deductions or maintenance expenses.
+
+Tenant comments must be stored as additional evidence rather than silently changing the original report.
+
+8.4 Inspection types
+
+Support:
+
+Initial property inspection.
+
+Pre-move-in inspection.
+
+Move-in condition report.
+
+Periodic property inspection.
+
+Maintenance-related inspection.
+
+Move-out inspection.
+
+Final handover inspection.
+
+8.5 Digital inspection checklist
+
+Create structured inspection categories:
+
+Structural condition
+
+Walls.
+
+Floors.
+
+Ceilings.
+
+Doors.
+
+Windows.
+
+Locks.
+
+Electrical
+
+Lighting.
+
+Switches.
+
+Power sockets.
+
+Electrical fixtures.
+
+Plumbing
+
+Water supply.
+
+Taps.
+
+Sinks.
+
+Toilets.
+
+Drainage.
+
+Water leakage.
+
+HVAC
+
+Air-conditioning.
+
+Ventilation.
+
+Thermostat.
+
+Cooling performance.
+
+Kitchen
+
+Cabinets.
+
+Countertops.
+
+Appliances.
+
+Sink.
+
+Fixtures.
+
+Bathrooms
+
+Sanitary fittings.
+
+Shower.
+
+Water pressure.
+
+Drainage.
+
+Fixtures.
+
+Other
+
+Furniture.
+
+Appliances.
+
+Parking.
+
+Access cards.
+
+Keys.
+
+Balcony.
+
+Common-area condition.
+
+General cleanliness.
+
+8.6 Condition classification
+
+Each inspection item should support:
+
+Good Condition.
+
+Minor Issue.
+
+Repair Required.
+
+Existing Damage.
+
+Not Applicable.
+
+Also record:
+
+Description.
+
+Severity.
+
+Photograph.
+
+Video, where supported.
+
+Location.
+
+Date.
+
+Inspector.
+
+Tenant comments.
+
+Owner comments.
+
+Resolution status.
+
+8.7 Evidence management
+
+For each photograph or evidence item, store:
+
+File ID.
+
+Related property.
+
+Unit.
+
+Inspection ID.
+
+Checklist item.
+
+Uploader.
+
+Upload timestamp.
+
+Original filename.
+
+File type.
+
+Description.
+
+Version.
+
+Access permissions.
+
+Preserve original evidence.
+
+Do not overwrite earlier inspection photographs.
+
+Use private document storage and audit logs.
+
+8.8 Tenant acknowledgement workflow
+
+Create the following workflow:
+
+Inspection Created → Report Submitted → Owner Review → Tenant Notified → Tenant Review → Tenant Acknowledgement or Additional Comments → Issue Review → Maintenance Assignment if Required → Resolution Evidence → Final Review → Report Completed.
+
+A tenant acknowledgement must not be represented as unconditional agreement with every finding.
+
+Allow the tenant to acknowledge receipt while recording disagreements or additional observations separately.
+
+8.9 Move-in and move-out comparison
+
+Create a side-by-side inspection comparison.
+
+Compare:
+
+Initial condition.
+
+Latest condition.
+
+Move-out condition.
+
+Existing defects.
+
+Newly reported issues.
+
+Maintenance history.
+
+Resolved issues.
+
+Unresolved issues.
+
+Display before-and-after photographs.
+
+Clearly distinguish pre-existing defects from subsequently reported damage.
+
+Do not automatically calculate or deduct money from a tenant's security deposit based only on an inspection result.
+
+Any proposed deduction must go through the existing authorised owner review and financial settlement process, with supporting evidence and contractual/legal checks.
+
+8.10 Digital report generation
+
+Generate a professional PDF containing:
+
+Company information.
+
+Property name.
+
+Property ID.
+
+Building and unit.
+
+Owner information.
+
+Tenant information, where authorised.
+
+Inspection type.
+
+Inspection date.
+
+Inspector details.
+
+Checklist results.
+
+Comments.
+
+Photographs.
+
+Existing defects.
+
+Additional tenant observations.
+
+Maintenance issues.
+
+Acknowledgement history.
+
+Review status.
+
+Signatures or acknowledgement evidence where supported.
+
+Include a unique report ID and document version.
+
+9. INTEGRATION BETWEEN ALL FIVE USPs
+
+These modules must not function as five disconnected features.
+
+Create a shared property intelligence layer connecting the five USPs.
+
+Integration 1 — Profitability and Maintenance
+
+Maintenance expenditure should automatically flow into the financial ledger when approved and recorded.
+
+Property profitability reports should reflect the actual approved financial transactions.
+
+Maintenance cost trends should contribute to property financial analysis.
+
+Integration 2 — Maintenance and Vendor Marketplace
+
+Maintenance work orders should be linked to vendor assignments.
+
+Vendor performance should be calculated from actual work order events.
+
+Completed and reopened jobs should update vendor performance records.
+
+Integration 3 — Building Health and Condition Reports
+
+Inspection results should contribute to building health indicators where relevant.
+
+Recurring defects should trigger maintenance attention.
+
+Unresolved critical inspection findings should appear in the building health dashboard.
+
+Integration 4 — Vacancy and Profitability
+
+Vacant units should contribute to vacancy opportunity/loss calculations.
+
+Lease expiry information should feed the vacancy risk engine.
+
+Rental collection and occupancy should contribute to profitability analysis.
+
+Integration 5 — Vacancy and Property Condition
+
+Before relisting a vacant unit, the system should check its latest condition report.
+
+Unresolved defects should be visible to the Owner and authorised Agent.
+
+The system should recommend property preparation before the next tenancy.
+
+Integration 6 — Tenant Condition and Maintenance
+
+Tenant-reported inspection issues should be capable of generating linked maintenance requests.
+
+The tenant should receive updates about the resolution of their own reported issues.
+
+Integration 7 — Owner Decision Centre
+
+Create a consolidated Owner Decision Centre displaying:
+
+Profitability insights.
+
+Building health alerts.
+
+Vendor approval requests.
+
+Vacancy reduction recommendations.
+
+Pending condition report acknowledgements.
+
+Allow the Owner to navigate directly to the relevant record and take authorised action.
+
+10. DATABASE AND BACKEND DESIGN REQUIREMENTS
+
+Inspect the current schema before creating new tables.
+
+Reuse existing property, owner, tenant, lease, transaction, maintenance, vendor, inspection and document records.
+
+Add new entities only where necessary.
+
+Suggested logical entities:
+
+Profitability
+
+PropertyFinancialSummary.
+
+PropertyRevenueRecord.
+
+PropertyExpenseRecord.
+
+PropertyProfitabilitySnapshot.
+
+ProfitabilityInsight.
+
+Building health
+
+PropertyAsset.
+
+AssetMaintenanceHistory.
+
+BuildingHealthAssessment.
+
+MaintenanceRiskAssessment.
+
+PreventiveMaintenanceSchedule.
+
+PredictiveMaintenanceAlert.
+
+Vendor marketplace
+
+VendorProfile.
+
+VendorServiceCategory.
+
+VendorVerification.
+
+VendorPerformanceRecord.
+
+VendorReview.
+
+VendorDispute.
+
+Vacancy
+
+VacancyRecord.
+
+VacancyRiskAssessment.
+
+RentalPriceRecommendation.
+
+VacancyAction.
+
+LeaseExpiryForecast.
+
+ListingPerformanceRecord.
+
+Condition reports
+
+PropertyConditionReport.
+
+InspectionChecklistItem.
+
+ConditionEvidence.
+
+ConditionObservation.
+
+TenantAcknowledgement.
+
+ConditionReportVersion.
+
+These are logical design suggestions, not instructions to create duplicate tables if equivalent entities already exist.
+
+Technical requirements
+
+Maintain relational integrity.
+
+Use property and unit references consistently.
+
+Implement company-level data isolation.
+
+Implement role-based access control.
+
+Keep audit history.
+
+Validate all financial calculations on the backend.
+
+Avoid duplicate transactions.
+
+Preserve historical snapshots.
+
+Support configurable jurisdiction rules.
+
+Expose versioned API endpoints.
+
+Add appropriate indexes.
+
+Use background jobs for heavy analytics and scheduled alerts.
+
+Use PostgreSQL and existing FastAPI conventions.
+
+Use PostGIS where geographic queries are needed.
+
+11. AI AND INTELLIGENCE RULES
+
+The five features may use analytics, rules and AI assistance.
+
+However, apply the following boundaries:
+
+Financial totals must come from deterministic ledger calculations.
+
+Profitability recommendations must show their supporting figures.
+
+Maintenance predictions must be evidence-based.
+
+Building health indicators must show data completeness.
+
+Vendor ratings must be calculated from verified work orders.
+
+Vacancy suggestions must explain the underlying data.
+
+Condition report evidence must remain traceable to original uploads.
+
+AI must not independently approve contracts, financial transactions, vendor payments or deposit deductions.
+
+AI must not override permissions.
+
+AI-generated summaries must be distinguishable from verified records.
+
+If the available data is insufficient, display a clear insufficient-data state.
+
+Do not invent market statistics, building failures, vendor ratings or financial returns.
+
+12. PREMIUM UI/UX REQUIREMENTS
+
+Maintain the existing PMA visual identity.
+
+The five new modules must look like premium built-in parts of the application.
+
+Design direction
+
+Apple-inspired premium design philosophy:
+
+Clean white surfaces.
+
+Elegant navy navigation.
+
+Subtle gold accents.
+
+High-quality typography.
+
+Spacious layouts.
+
+Clear information hierarchy.
+
+Professional charts.
+
+Refined icons.
+
+Consistent component styles.
+
+Restrained gradients.
+
+Subtle shadows.
+
+Animation
+
+Use Framer Motion for:
+
+Dashboard KPI transitions.
+
+Chart rendering.
+
+Property card interactions.
+
+Health status transitions.
+
+Vendor comparison interactions.
+
+Vacancy insight cards.
+
+Inspection checklist progress.
+
+Image comparison.
+
+Modal and drawer transitions.
+
+Page navigation.
+
+Avoid excessive motion.
+
+Interactive visualisations
+
+Create:
+
+Profitability trend charts.
+
+Property financial comparison charts.
+
+Building health indicators.
+
+Asset maintenance timelines.
+
+Vendor comparison tables.
+
+Vacancy duration analytics.
+
+Lease expiry timelines.
+
+Property condition image comparisons.
+
+Inspection completion indicators.
+
+Every chart must have readable labels, tooltips, date ranges and appropriate empty states.
+
+Responsive behaviour
+
+Support desktop, tablet and mobile.
+
+Adapt large analytics dashboards for mobile without simply shrinking desktop layouts.
+
+Tenant condition reporting must be especially easy to use on mobile because tenants may upload photographs directly from their devices.
+
+13. NOTIFICATIONS AND AUTOMATED WORKFLOWS
+
+Create configurable notifications for:
+
+Profitability
+
+Significant expense changes.
+
+Outstanding rent.
+
+Vacancy-related revenue loss.
+
+Profitability deterioration.
+
+Building health
+
+Critical maintenance risk.
+
+Repeated asset failures.
+
+Overdue preventive maintenance.
+
+Deteriorating inspection indicators.
+
+Vendor marketplace
+
+Vendor verification expiry.
+
+Poor verified performance.
+
+Work order delay.
+
+Disputed completion.
+
+Pending owner approval.
+
+Vacancy reduction
+
+Upcoming lease expiry.
+
+Tenant renewal decision required.
+
+Long-standing vacancy.
+
+Low listing engagement.
+
+New rental offer.
+
+Condition reports
+
+Inspection scheduled.
+
+Report submitted.
+
+Tenant acknowledgement pending.
+
+Additional observation submitted.
+
+Critical defect recorded.
+
+Maintenance issue unresolved.
+
+Inspection completed.
+
+All notifications must link to the relevant property, unit, report or transaction.
+
+14. SECURITY AND DATA PRIVACY
+
+Implement:
+
+Strict company-level data isolation.
+
+Owner property-level permissions.
+
+Tenant tenancy-level permissions.
+
+Private document storage.
+
+Secure image uploads.
+
+Malware scanning.
+
+Expiring download links.
+
+Audit logs.
+
+Sensitive document access tracking.
+
+Backend validation.
+
+Encryption in transit and at rest.
+
+Retention and deletion policies.
+
+Tenants must never see other tenants' information or internal owner-only financial and operational records.
+
+15. IMPLEMENTATION PHASES
+
+Implement in controlled phases.
+
+Phase 1 — Data and integration foundation
+
+Inspect existing schema.
+
+Map existing modules.
+
+Establish role permissions.
+
+Reuse property and financial data.
+
+Create shared API/service architecture.
+
+Phase 2 — Property Profitability Intelligence
+
+Company Administrator dashboard.
+
+Owner profitability dashboard.
+
+Property financial detail.
+
+Calculation engine.
+
+Historical analytics.
+
+Phase 3 — Predictive Maintenance and Building Health
+
+Asset register.
+
+Building health dashboard.
+
+Risk indicators.
+
+Preventive maintenance scheduler.
+
+Maintenance alerts.
+
+Phase 4 — Vendor Marketplace
+
+Vendor directory.
+
+Vendor verification.
+
+Vendor profiles.
+
+Performance accountability.
+
+Comparison.
+
+Owner approval workflows.
+
+Phase 5 — Vacancy Reduction Engine
+
+Vacancy analytics.
+
+Lease expiry risk.
+
+Rental pricing intelligence.
+
+Vacancy action recommendations.
+
+Renewal and listing workflow integration.
+
+Phase 6 — Digital Property Condition Reports
+
+Inspection checklist.
+
+Evidence uploads.
+
+Owner reports.
+
+Tenant-specific report access.
+
+Acknowledgement.
+
+Issue resolution.
+
+Move-in/move-out comparison.
+
+Phase 7 — Cross-module integration
+
+Connect all five modules.
+
+Connect notifications.
+
+Connect financial ledger.
+
+Connect maintenance.
+
+Connect tenancy.
+
+Connect documents.
+
+Test role permissions.
+
+16. FINAL ACCEPTANCE CRITERIA
+
+The implementation is complete only when:
+
+All five USPs appear in the correct role dashboards and navigation.
+
+Company Administrators can access the full company-level functionality.
+
+Owners can access only their own properties and relevant information.
+
+Tenants can access only their own property condition reports and related issues.
+
+Profitability calculations reconcile with the existing financial ledger.
+
+Maintenance risk indicators show their evidence and data completeness.
+
+Building health does not claim to be a certified engineering assessment.
+
+Vendor performance derives from verified work orders.
+
+Owners retain appropriate vendor approval and selection authority.
+
+Vacancy recommendations use actual tenancy and listing information.
+
+Rental pricing recommendations distinguish actual transactions from estimates.
+
+Condition reports preserve original evidence and version history.
+
+Tenant acknowledgements and disagreements are separately recorded.
+
+Move-in and move-out reports can be compared.
+
+Maintenance issues from inspections can connect to the existing maintenance workflow.
+
+Notifications work with the relevant records.
+
+All screens are responsive.
+
+Existing modules and roles remain functional.
+
+No fabricated data is presented as live information.
+
+All sensitive operations are protected by backend permissions and audit logs.
+
+FINAL DIRECTION
+
+These five features are the major differentiators of this PMA.
+
+Do not implement them as ordinary CRUD pages.
+
+Build them as a connected property intelligence ecosystem:
+
+Property Profitability Intelligence tells the Owner and Company Administrator how properties are performing financially.
+
+Predictive Maintenance and Building Health helps them understand property condition and maintenance risks.
+
+Vendor Marketplace provides accountable maintenance service providers.
+
+Rental Vacancy Reduction helps minimise unoccupied periods and improve leasing performance.
+
+Digital Property Condition Reports provide transparent, traceable records for Owners and Tenants.
+
+The final product should feel like a premium international property intelligence platform rather than a conventional property management dashboard.
+
+Preserve the existing PMA and integrate these five capabilities deeply into its existing workflows.
